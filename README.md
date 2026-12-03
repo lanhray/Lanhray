@@ -22,9 +22,10 @@ Focus: compliance-as-code, cloud evidence automation, and AI workflows with huma
 | **Delivery & Containers** | Git, GitHub Actions, Docker |
 
 ---
-## Projects
-Project	What it does	Status
-Access review evidence collector	Pulls IAM and GitHub user data and flags access exceptions, mapped to SOC 2 CC6 / ISO 27001	🔨 In progress
-Continuous compliance pipeline	Daily SOC 2 benchmark scans; Checkov blocks non-compliant Terraform	📅 Planned
-Vendor SOC 2 report triage agent	Extracts opinion, CUECs, and exceptions from SOC 2 reports, with human sign-off	📅 Planned
-Cited questionnaire auto-responder	Answers security questionnaires only from approved policies, with citations	📅 Planned
+## Active & Planned Projects
+| Project	| What it does	| Status |
+| :--- | :--- | :--- |
+| **Access Review Evidence Collector** | Pulls IAM and GitHub user data to flag access exceptions, mapped to SOC 2 CC6 and ISO 27001 controls | 🔨 In progress |
+| **Continuous Compliance Pipeline** | Runs daily SOC 2 benchmark scans and uses Checkov to block non-compliant Terraform changes | 📅 Planned |
+| **Vendor SOC 2 Report Triage Agent** | Extracts audit opinions, CUECs, and exceptions from SOC 2 reports with human-in-the-loop sign-off | 📅 Planned |
+| **Cited Questionnaire Auto-Responder** | Drafts security questionnaire answers grounded strictly in approved policies with source citations | 📅 Planned |
