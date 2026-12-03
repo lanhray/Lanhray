@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Lanre 👋
 
-<!--
-**lanhray/Lanhray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GRC professional trying to  building compliance automation. I turn manual audit work into code: automated evidence collection, continuous control monitoring, and safe AI workflows for compliance teams.
 
-Here are some ideas to get you started:
+🎯 Target role: GRC Engineer · GRC Automation Specialist · Security Compliance Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##
+What I bring
+9+ years in GRC: control design and testing, audit readiness, risk assessments, policy, and vendor risk
+Frameworks: SOC 2 · ISO 27001 · PCI DSS · NIST CSF / 800-53
+Focus: compliance-as-code, cloud evidence automation, and AI workflows with human-in-the-loop guardrails
+Tech stack
+Area	Tools
+Languages	Python, SQL
+Cloud	AWS (IAM, CloudTrail, Config)
+Infrastructure & policy-as-code	Terraform, Checkov
+Compliance monitoring	Powerpipe, Prowler
+Automation & AI	n8n, LLM APIs (Claude / OpenAI), Supabase (vector store)
+Workflow	Git, GitHub Actions, Docker
+Projects
+Project	What it does	Status
+Access review evidence collector	Pulls IAM and GitHub user data and flags access exceptions, mapped to SOC 2 CC6 / ISO 27001	🔨 In progress
+Continuous compliance pipeline	Daily SOC 2 benchmark scans; Checkov blocks non-compliant Terraform	📅 Planned
+Vendor SOC 2 report triage agent	Extracts opinion, CUECs, and exceptions from SOC 2 reports, with human sign-off	📅 Planned
+Cited questionnaire auto-responder	Answers security questionnaires only from approved policies, with citations	📅 Planned
